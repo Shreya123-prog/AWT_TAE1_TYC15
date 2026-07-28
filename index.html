@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Web Expense Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Personal Web Expense Analyzer</h1>
+
+  <div class="container">
+    <form id="expenseForm">
+      <h2>Enter Your Details</h2>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="e.g. Shreya Shinde">
+      <p class="error" id="err-name"></p>
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" placeholder="e.g. C15">
+      <p class="note">Pattern: one uppercase letter followed by 2-3 digits (e.g. C15, A101).</p>
+      <p class="error" id="err-roll"></p>
+      <label for="expense">Monthly Internet Expense (Rs.)</label>
+      <input type="text" id="expense" placeholder="e.g. 800">
+      <p class="note">Enter an amount between 0 and 10000.</p>
+      <p class="error" id="err-expense"></p>
+      <label for="subscriptions">Number of Online Subscriptions</label>
+      <input type="text" id="subscriptions" placeholder="e.g. 3">
+      <p class="note">Enter a value between 0 and 20.</p>
+      <p class="error" id="err-subscriptions"></p>
+      <label>Online Services Used</label>
+      <div id="serviceList"></div>
+      <button type="submit">Analyze Spending</button>
+      <button type="button" id="resetBtn">Reset</button>
+      <p id="formStatus"></p>
+    </form>
+    <div class="result-card" id="resultCard">
+      <h2>Expense Report</h2>
+      <p><strong>Name:</strong> <span id="resName">-</span></p>
+      <p><strong>Roll Number:</strong> <span id="resRoll">-</span></p>
+      <p><strong>Monthly Internet Expense:</strong> Rs. <span id="resExpense">-</span></p>
+      <p><strong>Online Subscriptions:</strong> <span id="resSubscriptions">-</span></p>
+      <p><strong>Spending Score:</strong> <span id="resScore">-</span></p>
+
+      <h3>Digital Spending Level</h3>
+      <p id="statusMessage" class="status-box">Fill the form and click "Analyze Spending".</p>
+      <h3>Online Services Used</h3>
+      <ul id="resServiceList"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

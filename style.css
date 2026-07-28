@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+.exam-info {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-left: 5px solid #ff9933;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.exam-info p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #1b4f72;
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+form {
+  background-color: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  padding: 20px 25px;
+  width: 380px;
+}
+
+form h2 {
+  margin-top: 0;
+  color: #1b4f72;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.note {
+  font-size: 12px;
+  color: #555;
+  margin: 4px 0 0;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 12px;
+  margin: 3px 0 0;
+  min-height: 14px;
+}
+
+#serviceList {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+#serviceList ul {
+  padding-left: 18px;
+  margin: 6px 0 0;
+}
+
+button {
+  margin-top: 18px;
+  margin-right: 10px;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: #1b4f72;
+  color: #ffffff;
+}
+
+#resetBtn {
+  background-color: #e0e0e0;
+  color: #222;
+}
+
+#formStatus {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.result-card {
+  background-color: #ffffff;
+  border: 2px solid #1b4f72;
+  border-radius: 8px;
+  padding: 20px 25px;
+  width: 320px;
+  height: fit-content;
+}
+
+.result-card h2 {
+  margin-top: 0;
+  color: #1b4f72;
+  text-align: center;
+}
+
+.result-card h3 {
+  color: #1b4f72;
+  margin-bottom: 5px;
+}
+
+.result-card p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.status-box {
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  background-color: #eeeeee;
+}
+
+.status-low {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-moderate {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-high {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+#resServiceList {
+  padding-left: 18px;
+  margin-top: 0;
+}
